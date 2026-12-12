@@ -182,7 +182,7 @@
  "Evil0ctal/Evil0ctal": {
   "additions": 4239,
   "deletions": 476,
-  "head": "6d162da7b54d79b0e5b4f79a5b797d6280a10a22",
+  "head": "51f563d6eb1849402e7c4cef90dfc46ba3ace1b3",
   "last_date": "2026-09-12T13:23:40Z",
   "oids": [
    "6524063b278b8582a6e03f2c738e48b1aaaa1eb1"
@@ -447,6 +447,15 @@
   "last_date": "2024-02-03T12:06:03Z",
   "oids": [
    "b71f66fb091e9a8015ba33d19aab79e4151554ec"
+  ]
+ },
+ "Evil0ctal/TrollDeploy": {
+  "additions": 22,
+  "deletions": 0,
+  "head": "2acaeffc26c56c940f4c27c951d3aa633b1249e9",
+  "last_date": "2026-12-11T08:00:22Z",
+  "oids": [
+   "2acaeffc26c56c940f4c27c951d3aa633b1249e9"
   ]
  },
  "Evil0ctal/URLDecoder": {
