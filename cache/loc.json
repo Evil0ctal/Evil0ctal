@@ -44,6 +44,15 @@
    "ab5a51d0224e11fa48147d3ab17a5762290fff1c"
   ]
  },
+ "Evil0ctal/AppRetro": {
+  "additions": 3918,
+  "deletions": 395,
+  "head": "9ce994ae05b8800757db584f228149bef9560c47",
+  "last_date": "2026-12-20T23:25:30Z",
+  "oids": [
+   "9ce994ae05b8800757db584f228149bef9560c47"
+  ]
+ },
  "Evil0ctal/Binary-Maze-CTF-Challenge": {
   "additions": 725,
   "deletions": 213,
@@ -182,7 +191,7 @@
  "Evil0ctal/Evil0ctal": {
   "additions": 4239,
   "deletions": 476,
-  "head": "a8ef2be330b107f2606e84f056219fc3b23813b8",
+  "head": "fe57d1894f35c404d8f7e7a6fb062a6d7deafc4e",
   "last_date": "2026-09-12T13:23:40Z",
   "oids": [
    "6524063b278b8582a6e03f2c738e48b1aaaa1eb1"
