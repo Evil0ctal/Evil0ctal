@@ -135,12 +135,12 @@
   ]
  },
  "Evil0ctal/Douyin_TikTok_Download_API": {
-  "additions": 309054,
-  "deletions": 43071,
-  "head": "f8333fe68d088d99df334adf1153df94c632d892",
-  "last_date": "2026-12-06T07:26:03Z",
+  "additions": 314462,
+  "deletions": 43872,
+  "head": "e3d6e2184d7d741772b512abaf0c0208d1af445c",
+  "last_date": "2026-12-25T16:30:56Z",
   "oids": [
-   "f8333fe68d088d99df334adf1153df94c632d892"
+   "e3d6e2184d7d741772b512abaf0c0208d1af445c"
   ]
  },
  "Evil0ctal/Douyin_TikTok_ToolBox": {
@@ -191,7 +191,7 @@
  "Evil0ctal/Evil0ctal": {
   "additions": 4239,
   "deletions": 476,
-  "head": "5e0f1634026731ec14a339d8310272f3951ef814",
+  "head": "0d0ba7404e0d93ada231c48dd0975683fbcb9ff0",
   "last_date": "2026-09-12T13:23:40Z",
   "oids": [
    "6524063b278b8582a6e03f2c738e48b1aaaa1eb1"
@@ -524,7 +524,7 @@
  "Evil0ctal/douyin.wtf": {
   "additions": 8279,
   "deletions": 265,
-  "head": "54ddcf756e99bd3f1c0ea73af932db5efbf9b2e2",
+  "head": "5985a1636a903dfff79084255e880de10877ea8c",
   "last_date": "2026-12-06T07:14:05Z",
   "oids": [
    "2b01c34bbca56f7960fbabf3692e177555425b8f"
